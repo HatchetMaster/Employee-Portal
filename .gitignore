@@ -1,0 +1,60 @@
+# Logs directory and files
+logs/
+*.log
+
+# Vendor dependencies (if using Composer)
+vendor/
+composer.phar
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio files
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Session files
+sessions/
+tmp/
+
+# Upload directories
+uploads/
+
+# Cache directories
+cache/
+
+# PHP specific
+.phpunit.result.cache
+
+# Conversation/documentation files
+conversations/
+chat_logs/
+*.conversation.txt
+*.conversation.md
+chat_*.txt
+chat_*.md
+copilot_*.txt
+copilot_*.md
+notes.txt
+notes.md
+TODO.txt
+TODO.md
+CopilotIndices/
+FileContextIndex/
