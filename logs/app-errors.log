@@ -1,0 +1,36 @@
+[2025-07-08T00:58:58+02:00] openssl_decrypt(): IV passed is only 15 bytes long, cipher expects an IV of precisely 16 bytes, padding with \0 in C:\xampp\htdocs\School\init.php on line 71
+[2025-07-08T01:00:51+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:00:53+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:03:28+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:03:30+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:47:59+02:00] file_put_contents(C:\xampp\htdocs\School\migrations/logs/encryption_issues.log): Failed to open stream: No such file or directory in C:\xampp\htdocs\School\migrations\check_encryption_integrity.php on line 33
+[2025-07-08T02:27:40+02:00] The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\School\Database.php on line 74
+[2025-07-08T02:51:29+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\encryption_diagnostics.php on line 4
+[2025-07-08T03:12:36+02:00] Constant DATA_ENC_CIPHER already defined in C:\xampp\htdocs\School\tests\test_phone_encryption.php on line 4
+[2025-07-08T03:35:16+02:00] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\School\Database.php on line 15
+[2025-07-09T01:29:20+02:00] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\School\Database.php on line 15
+[2025-07-09T01:29:38+02:00] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\School\Database.php on line 15
+[2025-07-12T15:13:43+02:00] Cannot access private property ProfileEdit::$user in C:\xampp\htdocs\School\profile.php on line 6
+[2025-07-12T15:14:29+02:00] Cannot access private property ProfileEdit::$user in C:\xampp\htdocs\School\profile.php on line 6
+[2025-07-12T15:35:38+02:00] Cannot access private property ProfileEdit::$user in C:\xampp\htdocs\School\profile.php on line 6
+[2025-07-15T01:53:32+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\migrate.php on line 4
+[2025-07-15T02:40:34+02:00] Decryption failed in C:\xampp\htdocs\School\init.php on line 93
+[2025-07-15T02:40:35+02:00] Decryption failed in C:\xampp\htdocs\School\init.php on line 93
+[2025-07-15T02:43:32+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T02:44:32+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:23:13+02:00] Cannot assign null to property ProfileEdit::$user of type array in C:\xampp\htdocs\School\profile_edit.php on line 49
+[2025-07-15T03:23:17+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:23:21+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:26:26+02:00] Cannot assign null to property ProfileEdit::$user of type array in C:\xampp\htdocs\School\profile_edit.php on line 49
+[2025-07-15T03:26:31+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:26:33+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:29:11+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-15T03:29:13+02:00] User not found in C:\xampp\htdocs\School\profile_edit.php on line 24
+[2025-07-20T22:57:02+02:00] Too few arguments to function LoginHandler::__construct(), 0 passed in C:\xampp\htdocs\School\login.php on line 5 and exactly 1 expected in C:\xampp\htdocs\School\loginHandler.php on line 14
+[2025-07-20T22:59:56+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\migrate.php on line 4
+[2025-07-20T23:07:54+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\migrate.php on line 4
+[2025-07-20T23:30:45+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\migrate.php on line 4
+[2025-07-20T23:34:35+02:00] Call to private Database::__construct() from global scope in C:\xampp\htdocs\School\migrate.php on line 5
+[2025-07-20T23:38:18+02:00] Using $this when not in object context in C:\xampp\htdocs\School\migrate.php on line 5
+[2025-07-20T23:38:47+02:00] Using $this when not in object context in C:\xampp\htdocs\School\migrate.php on line 13
+[2025-07-20T23:39:39+02:00] Expected mysqli connection, got Database in C:\xampp\htdocs\School\migrate.php on line 15

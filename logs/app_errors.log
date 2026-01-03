@@ -1,0 +1,2 @@
+[22-Jul-2025 00:03:51 Europe/Berlin] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed when a session is active in C:\xampp\htdocs\School\init.php on line 6
+[22-Jul-2025 00:03:51 Europe/Berlin] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\School\init.php on line 23

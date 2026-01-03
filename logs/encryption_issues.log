@@ -1,0 +1,5 @@
+[2025-07-08T00:58:58+02:00] openssl_decrypt(): IV passed is only 15 bytes long, cipher expects an IV of precisely 16 bytes, padding with \0 in C:\xampp\htdocs\School\init.php on line 71
+[2025-07-08T01:00:51+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:00:53+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:03:28+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
+[2025-07-08T01:03:30+02:00] Decryption error: IV is too short in C:\xampp\htdocs\School\init.php on line 75
