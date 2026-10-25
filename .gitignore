@@ -1,6 +1,8 @@
 # Logs directory and files
 logs/
 *.log
+.vs/
+node_modules/
 
 # Vendor dependencies (if using Composer)
 vendor/
